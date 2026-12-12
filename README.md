@@ -1,8 +1,33 @@
-﻿# Big Data Analytics Final Project
+﻿# 🏦 Big Data Analytics Final Project
+
+**Financial Fraud Detection in Credit Card Transactions**
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
+[![Apache Spark 3.x](https://img.shields.io/badge/Spark-3.x-E25A1C?logo=apachespark)](https://spark.apache.org/)
+[![Apache Hadoop 3.x](https://img.shields.io/badge/Hadoop-3.x-6b2c92?logo=apachehadoop)](https://hadoop.apache.org/)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange?logo=jupyter)](https://jupyter.org/)
 
 **Deadline:** Monday, 14th of December 2026 at 11:59 PM  
 **Team Size:** 7–10 students  
 **Tech Stack:** Python, PySpark (DataFrames, RDDs, SQL, MLlib, Structured Streaming), Hadoop (HDFS, Hadoop Streaming with Python)
+
+---
+
+## Table of Contents
+
+- [🏦 Big Data Analytics Final Project](#-big-data-analytics-final-project)
+  - [Table of Contents](#table-of-contents)
+  - [1. Project Title \& Description](#1-project-title--description)
+  - [2. Real-World Problem](#2-real-world-problem)
+  - [3. Tech Stack \& Tools](#3-tech-stack--tools)
+  - [4. Prerequisites \& Setup](#4-prerequisites--setup)
+    - [Running Notebooks with the `spark-env` Toolbox](#running-notebooks-with-the-spark-env-toolbox)
+  - [5. How to Run the Pipeline](#5-how-to-run-the-pipeline)
+  - [6. Team \& Contributors](#6-team--contributors)
+  - [7. Submission Constraints \& Deliverables](#7-submission-constraints--deliverables)
+  - [8. Repository Structure](#8-repository-structure)
+  - [9. License \& Acknowledgments](#9-license--acknowledgments)
 
 ---
 
@@ -74,7 +99,7 @@ pyspark --version
 
 ---
 
-## Running notebooks with the existing `spark-env` toolbox
+### Running Notebooks with the `spark-env` Toolbox
 
 On this Fedora workstation, `spark-env` already contains Spark. This avoids building PySpark’s large wheel in the regular Python environment. One-time setup (the project notebook environment is kept under `~/.cache`):
 
@@ -131,29 +156,20 @@ for the output schema and path overrides.
 
 ---
 
-## 6. Team Roles (10 Members)
+## 6. Team & Contributors
 
-| # | Role | Responsibility |
-|---|------|----------------|
-| 1 | Project Manager | Tracks timeline and ensures the Dec 14, 2026 deadline is met. |
-| 2 | Data Engineer | Manages HDFS ingestion, storage, and pipeline orchestration. |
-| 3 | Hadoop Developer | Implements mapper, reducer, and combiner scripts via Hadoop Streaming. |
-| 4 | PySpark Developer | Builds DataFrame, RDD, Spark SQL, and preprocessing pipelines. |
-| 5 | ML Engineer | Develops MLlib model or Structured Streaming application. |
-| 6 | Data Analyst | Performs EDA and statistical profiling with Spark SQL. |
-| 7 | Performance Engineer | Runs scalability and performance evaluation tests. |
-| 8 | QA & Test Engineer | Validates reproducibility and `spark.stop()` calls. |
-| 9 | Technical Writer | Authors the 10–14 page PDF report and documentation. |
-| 10 | DevOps / Release Engineer | Manages GitHub, issues, environment setup, final deliverable. |
+The Big Data Analytics Project Team is a group of 7–10 students collaborating on the end-to-end fraud detection pipeline. Current active contributors:
 
----
+| # | Contributor | GitHub Handle | Role | Contribution |
+|---|-------------|---------------|------|--------------|
+| 1 | Youssef Amr | [@Youssef-amr-TheSoloDev](https://github.com/Youssef-amr-TheSoloDev) | Project Manager / DevOps / Technical Writer | Project setup, README, dataset acquisition & metadata (Issue #1), PR review & merge |
+| 2 | Fady Naaim | [@Fadynaaim15](https://github.com/Fadynaaim15) | Data Engineer | Five Vs analysis + HDFS infrastructure (Issue #2), PR #11 |
+| 3 | Abdulluh11235 | [@Abdulluh11235](https://github.com/Abdulluh11235) | PySpark Developer | Data cleaning & preprocessing (Issue #3), PR #12 |
+| 4 | ZeeeeCS | [@ZeeeeCS](https://github.com/ZeeeeCS) | Data Analyst | EDA & statistical profiling (Issue #4), PR #13 |
+| 5 | fadymelad-12 | [@fadymelad-12](https://github.com/fadymelad-12) | ML Engineer / Visualization | Data visualization & insights (Issue #5), PR #15 |
+| 6 | Abdallah-M-Rashad | [@Abdallah-M-Rashad](https://github.com/Abdallah-M-Rashad) | Hadoop Developer | Hadoop Streaming MapReduce job (Issue #6), PR #14 |
 
-## 6.5. Contributors
-
-| # | Contributor | GitHub Handle | Contribution |
-|---|-------------|---------------|--------------|
-| 1 | Youssef Amr | [@Youssef-amr-TheSoloDev](https://github.com/Youssef-amr-TheSoloDev) | Project setup, README, dataset acquisition & metadata (Issue #1), PR review & merge |
-| 2 | Fady Naaim | [@Fadynaaim15](https://github.com/Fadynaaim15) | Five Vs analysis + HDFS infrastructure (Issue #2), PR #11 |
+*Additional team members will be added as roles are filled. See Section 6 for the full list of team roles.*
 
 
 
@@ -177,6 +193,7 @@ for the output schema and path overrides.
 ```
 big-data-project/
 ├── README.md
+├── LICENSE
 ├── requirements.txt
 ├── .gitignore
 ├── data/
@@ -199,7 +216,9 @@ big-data-project/
 ├── docs/
 │   ├── report/              # Final 10–14 page PDF report
 │   ├── diagrams/            # Architecture and pipeline diagrams
-│   └── DATASET_METADATA.md  # Dataset source, schema, and metadata (Issue #1)
+│   ├── INSIGHTS.md          # Analytical insights (Issue #5)
+│   ├── DATASET_METADATA.md  # Dataset source, schema, and metadata (Issue #1)
+│   └── EDA_STATISTICAL_SUMMARY.md  # EDA statistical summary (Issue #4)
 ├── logs/
 │   ├── terminal/            # Captured terminal execution logs
 │   └── spark/               # Spark application logs
@@ -212,7 +231,8 @@ big-data-project/
 
 ## 9. License & Acknowledgments
 
-[Insert License, e.g., MIT]  
-Acknowledgments to course instructors, TAs, and open-source communities (Apache Spark, Apache Hadoop, Jupyter, Python).
+This project is licensed under the [MIT License](LICENSE).
+
+**Acknowledgments:** Course instructors, TAs, and open-source communities (Apache Spark, Apache Hadoop, Jupyter, Python).
 
 *Prepared by the Big Data Analytics Project Team — Final Submission, December 14, 2026.*
